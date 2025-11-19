@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QuizMaster Arena — Home</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="icon" href="assets/icons/quiz-icon.svg" />
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav" id="mainNav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="logo-circle">Q</div>
+        <div class="brand-text">
+          <div class="brand-name">QuizMaster <span>Arena</span></div>
+          <div class="tagline">Compete • Learn • Win</div>
+        </div>
+      </div>
+
+      <nav class="nav-links" id="navLinks">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#quizcenter">Quiz</a>
+        <a class="nav-link" href="#events">Events</a>
+        <a class="nav-link" href="#leaderboard">Leaderboard</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <button id="loginBtn" class="btn-outline">Login</button>
+      </nav>
+
+      <button id="hamburger" class="hamburger" aria-label="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-left container">
+      <h1 class="hero-title">Think Fast. <span class="typed">Play Smart. Win Big.</span></h1>
+      <p class="hero-sub">Live timed rounds • Real-time leaderboard • Badges & prizes. Join the neon arena!</p>
+
+      <div class="hero-ctas">
+        <button class="btn btn-primary" id="startBtn">Start Quiz</button>
+        <button class="btn btn-outline" id="exploreBtn">View Events</button>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num" id="playersCount">1,024</div>
+          <div class="stat-label">Players</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">7</div>
+          <div class="stat-label">Categories</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">Daily</div>
+          <div class="stat-label">Tournaments</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="card-quiz">
+        <div class="card-header">Sample — Science</div>
+        <div class="card-question">Which planet is known as the Red Planet?</div>
+        <div class="card-options">
+          <button class="opt">Venus</button>
+          <button class="opt correct">Mars</button>
+          <button class="opt">Jupiter</button>
+          <button class="opt">Saturn</button>
+        </div>
+        <div class="card-footer">
+          <div class="timer">⏱ 30s</div>
+          <div class="points">+10</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ CENTER SCROLL HIGHLIGHT -->
+  <section id="quizcenter" class="section quizcenter">
+    <div class="container">
+      <div class="neon-banner">
+        <div class="neon-text">🔥 QUIZ • BRAINS • CHALLENGE • KNOWLEDGE • WINNERS 🔥</div>
+        <div class="marquee" aria-hidden="true">
+          <div class="marq-line">Live Blitz • 5 Rounds • Win Badges • Level Up •</div>
+          <div class="marq-line">Live Blitz • 5 Rounds • Win Badges • Level Up •</div>
+        </div>
+      </div>
+
+      <div class="quiz-cards">
+        <article class="quiz-card">
+          <div class="qc-emoji">🎯</div>
+          <h4>Quick Blitz</h4>
+          <p>10 Qns · 30s each</p>
+          <a href="quiz.html" class="btn-small">Play</a>
+        </article>
+
+        <article class="quiz-card">
+          <div class="qc-emoji">🧩</div>
+          <h4>Puzzle Mode</h4>
+          <p>Logic & reasoning</p>
+          <a href="quiz.html" class="btn-small">Play</a>
+        </article>
+
+        <article class="quiz-card">
+          <div class="qc-emoji">🏆</div>
+          <h4>Tournament</h4>
+          <p>Scheduled rounds · Prizes</p>
+          <a href="events.html" class="btn-small">Register</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPCOMING EVENTS (carousel horizontal) -->
+  <section id="events" class="section events">
+    <div class="container">
+      <div class="section-head">
+        <h3>Upcoming Events</h3>
+        <p>Don't miss next rounds — register early.</p>
+      </div>
+
+      <div class="events-track" id="eventsTrack" role="list">
+        <article class="event-card" role="listitem">
+          <h4>Intercollege Quiz</h4>
+          <p class="date">Nov 15, 2025 • 7:00 PM IST</p>
+          <p>Theme: Science & Tech · Prize: ₹5,000</p>
+          <a class="btn-small" href="quiz.html">Register</a>
+        </article>
+
+        <article class="event-card">
+          <h4>Weekly Blitz</h4>
+          <p class="date">Every Sun • 6:00 PM IST</p>
+          <p>Fast rounds across categories</p>
+          <a class="btn-small" href="quiz.html">Join</a>
+        </article>
+
+        <article class="event-card">
+          <h4>GK Cup</h4>
+          <p class="date">Dec 01, 2025 • 8:00 PM IST</p>
+          <p>Open national-level tournament</p>
+          <a class="btn-small" href="quiz.html">Register</a>
+        </article>
+
+        <article class="event-card">
+          <h4>Coder's Trivia</h4>
+          <p class="date">Dec 10, 2025 • 9:00 PM IST</p>
+          <p>Programming & CS quizzes</p>
+          <a class="btn-small" href="quiz.html">Join</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEADERBOARD -->
+  <section id="leaderboard" class="section leaderboard">
+    <div class="container">
+      <div class="section-head">
+        <h3>Leaderboard Highlights</h3>
+        <p>Top performers this week — real-time rankings.</p>
+      </div>
+
+      <div class="podium">
+        <div class="podium-item second reveal">
+          <div class="pos">2</div>
+          <div class="avatar">A</div>
+          <div class="player">Anika</div>
+          <div class="score">1450</div>
+        </div>
+
+        <div class="podium-item first reveal">
+          <div class="pos">1</div>
+          <div class="avatar">R</div>
+          <div class="player">Ravi</div>
+          <div class="score">1820</div>
+        </div>
+
+        <div class="podium-item third reveal">
+          <div class="pos">3</div>
+          <div class="avatar">S</div>
+          <div class="player">Sana</div>
+          <div class="score">1325</div>
+        </div>
+      </div>
+
+      <div class="leader-list reveal" id="leaderList">
+        <!-- JS fills sample list -->
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE (mini demo) -->
+  <section class="section experience">
+    <div class="container exp-grid">
+      <div class="cube-wrap">
+        <div class="rot-cube" id="rotCube">
+          <div class="face">Q</div>
+          <div class="face">?</div>
+          <div class="face">⚡</div>
+          <div class="face">🏆</div>
+          <div class="face">🧠</div>
+          <div class="face">⭐</div>
+        </div>
+      </div>
+
+      <div class="mini-quiz reveal">
+        <h4>Practice Question</h4>
+        <p class="q">Which element's symbol is 'O'?</p>
+        <div class="mini-opts">
+          <button class="mini opt">Gold</button>
+          <button class="mini opt correct">Oxygen</button>
+          <button class="mini opt">Iron</button>
+        </div>
+        <div class="mini-actions">
+          <button class="btn-small js-try">Try</button>
+          <button class="btn-small btn-outline js-explain">Explain</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="container contact-wrap">
+      <div class="contact-form neon-form reveal">
+        <h3>Contact Us</h3>
+        <p>Questions, suggestions or partnerships — send a message.</p>
+
+        <form id="contactForm" autocomplete="off">
+          <label class="field">
+            <input id="name" type="text" required />
+            <span class="label-text">Your name</span>
+          </label>
+
+          <label class="field">
+            <input id="email" type="email" required />
+            <span class="label-text">Email address</span>
+          </label>
+
+          <label class="field">
+            <textarea id="message" rows="4" required></textarea>
+            <span class="label-text">Message</span>
+          </label>
+
+          <div class="form-actions">
+            <button id="sendBtn" type="submit" class="btn btn-primary">Send Message</button>
+            <button id="subscribeBtn" type="button" class="btn btn-outline">Subscribe</button>
+          </div>
+        </form>
+      </div>
+
+      <aside class="contact-info reveal">
+        <div class="info-card glass">
+          <h4>Contact Info</h4>
+          <p>📧 quizmaster@demo.com</p>
+          <p>📞 +91 90000 00000</p>
+          <div class="socials">
+            <a href="#" aria-label="twitter">🐦</a>
+            <a href="#" aria-label="instagram">📸</a>
+            <a href="#" aria-label="youtube">▶</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo-circle small">Q</div>
+        <div>
+          <div class="brand-title">QuizMaster Arena</div>
+          <div class="brand-sub">Play daily • Learn fast</div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#quizcenter">Quiz</a>
+        <a href="#events">Events</a>
+        <a href="#leaderboard">Leaderboard</a>
+      </div>
+
+      <div class="footer-right">
+        <div class="built">© <span id="year"></span> QuizMaster Arena</div>
+        <div class="built-by">Built by <strong>Boopathi</strong> 💻</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Confetti layer -->
+  <div id="confettiLayer" aria-hidden="true"></div>
+
+  <!-- Scripts -->
+  <script src="js/script.js"></script>
+</body>
+</html>
